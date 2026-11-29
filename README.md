@@ -1,7 +1,7 @@
 # meeting-minutes-generator
 
 > AI Agent Skill · 从会议转写文档自动生成结构化会议纪要，可选一键输出为飞书文档 / Word 文档
-> 适用于以项目为进度的工作会议，比如游戏项目。
+> 来自游戏行业真实会议纪要产出的沉淀，适用于以项目为进度的工作会议，比如游戏项目。
 
 
 一个遵循 [Agent Skills](https://agentskills.io/home) 开放规范的 Skill，可在任何兼容的 AI Agent（TRAE / OpenCode / Cursor / Kiro / Claude Code / ChatGPT Codex 等）中直接加载使用。
