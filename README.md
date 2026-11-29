@@ -1,6 +1,7 @@
 # meeting-minutes-generator
 
 > AI Agent Skill · 从会议转写文档自动生成结构化会议纪要，可选一键输出为飞书文档 / Word 文档
+> 适用于以项目为进度的工作会议，比如游戏项目。
 
 [![Agent Skills](https://agentskills.io/assets/badge.svg)](https://agentskills.io/home)
 
